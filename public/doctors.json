@@ -1,0 +1,101 @@
+[
+  {
+    "image": "https://plus.unsplash.com/premium_photo-1658506671316-0b293df7c72b?w=600&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8MXx8ZG9jdG9yfGVufDB8fDB8fHww",
+    "name": "Dr. Arif Hossain",
+    "education": "MBBS, FCPS (Medicine)",
+    "speciality": "Internal Medicine",
+    "experience": "12 years",
+    "registrationNumber": "BMDC-102345",
+    "availability": ["Sunday", "Tuesday", "Thursday"],
+    "consultationFee": 800,
+    "workingAt": "Dhaka Medical College"
+  },
+  {
+    "image": "https://images.unsplash.com/photo-1582750433449-648ed127bb54?w=600&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8MTJ8fGRvY3RvcnxlbnwwfHwwfHx8MA%3D%3D",
+    "name": "Dr. Nusrat Jahan",
+    "education": "MBBS, MD (Cardiology)",
+    "speciality": "Cardiologist",
+    "experience": "10 years",
+    "registrationNumber": "BMDC-103678",
+    "availability": ["Monday", "Wednesday", "Friday"],
+    "consultationFee": 1200,
+    "workingAt": "Bangladesh Medical College"
+  },
+  {
+    "image": "https://plus.unsplash.com/premium_photo-1661764878654-3d0fc2eefcca?w=600&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8MTd8fGRvY3RvcnxlbnwwfHwwfHx8MA%3D%3D",
+    "name": "Dr. Kamal Ahmed",
+    "education": "MBBS, MS (Orthopedics)",
+    "speciality": "Orthopedic Surgeon",
+    "experience": "15 years",
+    "registrationNumber": "BMDC-109876",
+    "availability": ["Sunday", "Monday", "Thursday"],
+    "consultationFee": 1000,
+    "workingAt": "Rajshahi Medical College"
+  },
+  {
+    "image": "https://images.unsplash.com/photo-1594824476967-48c8b964273f?w=600&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8MjB8fGRvY3RvcnxlbnwwfHwwfHx8MA%3D%3D",
+    "name": "Dr. Shaila Akter",
+    "education": "MBBS, FCPS (Gynecology)",
+    "speciality": "Gynecologist",
+    "experience": "9 years",
+    "registrationNumber": "BMDC-104532",
+    "availability": ["Tuesday", "Thursday", "Saturday"],
+    "consultationFee": 900,
+    "workingAt": "Sir Salimullah Medical College"
+  },
+  {
+    "image": "https://images.unsplash.com/photo-1584432810601-6c7f27d2362b?w=600&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8Mjd8fGRvY3RvcnxlbnwwfHwwfHx8MA%3D%3D",
+    "name": "Dr. Farhan Karim",
+    "education": "MBBS, MD (Neurology)",
+    "speciality": "Neurologist",
+    "experience": "11 years",
+    "registrationNumber": "BMDC-107654",
+    "availability": ["Monday", "Wednesday", "Friday"],
+    "consultationFee": 1100,
+    "workingAt": "Chittagong Medical College"
+  },
+  {
+    "image": "https://images.unsplash.com/photo-1537368910025-700350fe46c7?w=600&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8MjZ8fGRvY3RvcnxlbnwwfHwwfHx8MA%3D%3D",
+    "name": "Dr. Anika Rahman",
+    "education": "MBBS, FCPS (Dermatology)",
+    "speciality": "Dermatologist",
+    "experience": "7 years",
+    "registrationNumber": "BMDC-106732",
+    "availability": ["Sunday", "Tuesday", "Friday"],
+    "consultationFee": 700,
+    "workingAt": "Bangabandhu Sheikh Mujib Medical College"
+  },
+  {
+    "image": "https://images.unsplash.com/photo-1673865641073-4479f93a7776?w=600&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8Mjh8fGRvY3RvcnxlbnwwfHwwfHx8MA%3D%3D",
+    "name": "Dr. Sajid Chowdhury",
+    "education": "MBBS, MS (ENT)",
+    "speciality": "ENT Specialist",
+    "experience": "13 years",
+    "registrationNumber": "BMDC-101987",
+    "availability": ["Monday", "Thursday", "Saturday"],
+    "consultationFee": 850,
+    "workingAt": "Shaheed Suhrawardy Medical College"
+  },
+  {
+    "image": "https://plus.unsplash.com/premium_photo-1723514536306-26fe5c4adeb7?w=600&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8Mjl8fGRvY3RvcnxlbnwwfHwwfHx8MA%3D%3D",
+    "name": "Dr. Mehnaz Sultana",
+    "education": "MBBS, FCPS (Pediatrics)",
+    "speciality": "Pediatrician",
+    "experience": "8 years",
+    "registrationNumber": "BMDC-108743",
+    "availability": ["Sunday", "Tuesday", "Thursday"],
+    "consultationFee": 750,
+    "workingAt": "Dhaka Medical College"
+  },
+  {
+    "image": "https://images.unsplash.com/photo-1612276529731-4b21494e6d71?w=600&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8MzV8fGRvY3RvcnxlbnwwfHwwfHx8MA%3D%3D",
+    "name": "Dr. Tanvir Alam",
+    "education": "MBBS, MD (Gastroenterology)",
+    "speciality": "Gastroenterologist",
+    "experience": "14 years",
+    "registrationNumber": "BMDC-105641",
+    "availability": ["Wednesday", "Friday", "Saturday"],
+    "consultationFee": 1150,
+    "workingAt": "Chittagong Medical College"
+  }
+]
