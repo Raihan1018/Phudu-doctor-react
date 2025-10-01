@@ -1,12 +1,12 @@
 import React from "react";
-import { useLoaderData, useParams } from "react-router-dom";
+import { Link, useLoaderData, useParams } from "react-router-dom";
 import { BiCheckCircle, BiXCircle } from "react-icons/bi";
+import { toast } from "react-toastify";
 
 const DoctorProfile = () => {
   const { id } = useParams();
   const data = useLoaderData();
 
-  // ✅ fix your find logic (you mistakenly used data instead of doctor)
   const singleDoctor = data.find(
     (doctor) => String(doctor.registrationNumber) === id
   );
@@ -76,29 +76,54 @@ const DoctorProfile = () => {
         <div className="flex justify-between items-center p-4 rounded-xl shadow-sm border bg-white hover:shadow-md transition w-full">
           <span className="font-medium text-gray-700">Availability</span>
 
-          {isAvailableToday ? (
-            <div className="flex items-center space-x-2">
-              <BiCheckCircle className="w-5 h-5 text-green-500" />
-              <span className="px-3 py-1 text-sm rounded-full bg-green-100 text-green-600 font-medium">
-                Available Today
-              </span>
-            </div>
-          ) : (
-            <div className="flex items-center space-x-2">
-              <BiXCircle className="w-5 h-5 text-red-500" />
-              <span className="px-3 py-1 text-sm rounded-full bg-red-100 text-red-600 font-medium">
-                Not Available
-              </span>
-            </div>
-          )}
-        </div>
-      </div>
+          <div className="mx-auto">
+            <Link to="/my-bookings" state={{ doctor: singleDoctor }}>
+              {isAvailableToday ? (
+                (() => {
+                  const existingBookings =
+                    JSON.parse(localStorage.getItem("bookings")) || [];
+                  const isAlreadyBooked = existingBookings.some(
+                    (doc) =>
+                      doc.registrationNumber === singleDoctor.registrationNumber
+                  );
 
-      {/* CTA */}
-      <div className="text-center mt-10">
-        <button className="px-6 py-3 bg-blue-600 text-white rounded-xl shadow-md hover:bg-blue-700 transition">
-          Book Appointment
-        </button>
+                  return isAlreadyBooked ? (
+                    <button
+                      disabled
+                      className="bg-gray-400 text-white px-4 py-2 rounded cursor-not-allowed"
+                    >
+                      Already Booked
+                    </button>
+                  ) : (
+                    <button
+                      onClick={() => {
+                        const updatedBookings = [
+                          ...existingBookings,
+                          singleDoctor,
+                        ];
+                        localStorage.setItem(
+                          "bookings",
+                          JSON.stringify(updatedBookings)
+                        );
+                        toast.success(`${name} booked successfully`);
+                      }}
+                      className="bg-blue-500 text-white px-4 py-2 rounded hover:bg-blue-600"
+                    >
+                      Book Now
+                    </button>
+                  );
+                })()
+              ) : (
+                <button
+                  disabled
+                  className="bg-gray-400 text-white px-4 py-2 rounded cursor-not-allowed"
+                >
+                  Not Available Today
+                </button>
+              )}
+            </Link>
+          </div>
+        </div>
       </div>
     </div>
   );
