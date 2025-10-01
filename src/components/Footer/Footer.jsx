@@ -1,7 +1,52 @@
 import React from "react";
 import { FaTwitter, FaYoutube, FaFacebookF } from "react-icons/fa";
+import { NavLink } from "react-router-dom";
 
 const Footer = () => {
+  const links = (
+    <>
+      <li>
+        <NavLink
+          className={({ isActive }) =>
+            isActive ? "text-green-400 underline underline-offset-2 " : ""
+          }
+          to="/"
+        >
+          Home
+        </NavLink>
+      </li>
+      <li>
+        <NavLink
+          className={({ isActive }) =>
+            isActive ? "text-green-400 underline underline-offset-2 " : ""
+          }
+          to="/my-bookings"
+        >
+          My-Bookings
+        </NavLink>
+      </li>
+      <li>
+        <NavLink
+          className={({ isActive }) =>
+            isActive ? "text-green-400 underline underline-offset-2 " : ""
+          }
+          to="/blogs"
+        >
+          Blogs
+        </NavLink>
+      </li>
+      <li>
+        <NavLink
+          className={({ isActive }) =>
+            isActive ? "text-green-400 underline underline-offset-2 " : ""
+          }
+          to="/contact"
+        >
+          Contact Us
+        </NavLink>
+      </li>
+    </>
+  );
   return (
     <footer className="bg-gradient-to-r from-indigo-600 to-blue-500 text-white py-10">
       <div className="max-w-6xl mx-auto px-4 flex flex-col md:flex-row justify-between items-center md:items-start gap-8">
@@ -28,15 +73,7 @@ const Footer = () => {
         <div className="flex flex-col md:flex-row gap-8 text-center md:text-left">
           <div className="flex flex-col gap-2">
             <h3 className="font-semibold text-lg">Services</h3>
-            <a href="#" className="hover:underline">
-              Book Doctor
-            </a>
-            <a href="#" className="hover:underline">
-              View Specialties
-            </a>
-            <a href="#" className="hover:underline">
-              Consultation
-            </a>
+           {links}
           </div>
           <div className="flex flex-col gap-2">
             <h3 className="font-semibold text-lg">Support</h3>
